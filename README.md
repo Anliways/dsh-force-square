@@ -16,6 +16,8 @@
 
 ![会话页](screenshot-session.png)
 
+![设置页](screenshot-settings.png)
+
 ## 安装
 
 在 dsh 里：插件 → 添加插件，填入：
