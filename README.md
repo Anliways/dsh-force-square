@@ -18,6 +18,10 @@
 
 ![设置页](screenshot-settings.png)
 
+![插件页](screenshot-plugins.png)
+
+![对话页](screenshot-chat.png)
+
 ## 安装
 
 在 dsh 里：插件 → 添加插件，填入：
